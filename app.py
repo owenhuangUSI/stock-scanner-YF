@@ -525,7 +525,7 @@ with title_text_col:
     st.markdown(
         """
         <h1 style="margin:0; padding-top:4px; font-size:42px; font-weight:800; line-height:1.2;">
-            台股掃描器 - 告訴我你會買日月光
+            台股掃描器 - 我是有錢的黃盟翔
         </h1>
         """,
         unsafe_allow_html=True,
